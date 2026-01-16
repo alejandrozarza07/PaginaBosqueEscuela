@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(180deg, #0b3d2e, #145a42);
+    color: white;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 40px 20px;
+    background: #0a2f22;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.header h1 {
+    font-size: 2.5em;
+    color: #6fe3b4;
+}
+
+.header p {
+    margin-top: 10px;
+    font-size: 1.1em;
+    color: #b9f2d0;
+}
+
+.subtitulo {
+    margin-top: 20px;   /* Espacio arriba */
+    font-size: 1.4em;
+    color: #9fe6c3;
+    font-weight: normal;
+}
+
+@media (min-width:600px) {
+    .contenedor {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+@media (min-width: 700px) {
+    .contenedor {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(280px, 1fr));
+        gap: 10px;
+    }
+}
+/* CONTENEDOR */
+.contenedor {
+    max-width: 1100px;
+    padding: 40px 20px;
+}
+
+/* TARJETAS */
+.card {
+    background: rgba(20, 90, 66, 0.95);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+    transform: translateY(20px);
+    opacity: 0;
+    margin: 10px;
+    animation: slideUp 1s ease forwards;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.5);
+}
+
+/* IMAGEN */
+.card img {
+    width: 100%;
+    height: clamp(200px,35%,00px);
+    object-fit: cover;
+}
+
+/* TEXTO */
+.info {
+    padding: 20px;
+}
+
+.info h2 {
+    color: #6fe3b4;
+    margin-bottom: 10px;
+}
+
+.info p {
+    font-size: 0.95em;
+    line-height: 1.5;
+    color: #e1fff1;
+    margin-bottom: 6px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0a2f22;
+    color: #9fe6c3;
+    margin-top: 40px;
+}
+
+/* ANIMACIONES */
+@keyframes slideUp {
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
